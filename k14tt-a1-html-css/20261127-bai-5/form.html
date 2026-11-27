@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Form</title>
+    </head>
+    <body>
+        <form action="#" method="post">
+            <h2 style="margin-bottom: 0">Form đặt phòng</h2>
+            <div><b>(*) những dữ liệu yêu cầu bắt buộc</b></div>
+            <br />
+
+            <label for="hoTen">Họ và tên*:</label>
+            <br />
+            <input
+                type="text"
+                name="hoTen"
+                id="hoTen"
+                placeholder="Vui lòng nhập họ tên"
+                required
+            />
+            <br />
+            <br />
+
+            <label for="email">Email address*:</label>
+            <br />
+            <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="Vui lòng nhập email"
+                required
+            />
+            <br />
+            <br />
+
+            <label for="goiDuLich">Chọn gói du lịch*:</label>
+            <br />
+            <select name="goiDuLich" id="goiDuLich">
+                <option value="">Chọn gói du lịch</option>
+                <option value="goi-1">Gói 1</option>
+                <option value="goi-2">Gói 2</option>
+                <option value="goi-3">Gói 3</option>
+            </select>
+            <br />
+            <br />
+
+            <label for="ngayNhanPhong">Ngày nhận phòng*:</label>
+            <br />
+            <input type="date" name="ngayNhanPhong" id="ngayNhanPhong" />
+            <br />
+            <br />
+
+            <label for="soLuongNguoi">Số lượng người*:</label>
+            <br />
+            <input
+                type="text"
+                name="soLuongNguoi"
+                id="soLuongNguoi"
+                placeholder="Nhập số lượng người"
+            />
+            <br />
+            <br />
+
+            <div>Chọn tiện ích thêm*:</div>
+
+            <div
+                style="
+                    display: grid;
+                    grid-template-columns: repeat(2, auto);
+                    width: fit-content;
+                "
+            >
+                <label for="comboAnSang">Combo ăn sáng</label>
+                <input
+                    type="checkbox"
+                    name="tienIchThem"
+                    id="comboAnSang"
+                    value="comboAnSang"
+                />
+
+                <label for="cheoThuyen">Chèo thuyền</label>
+                <input
+                    type="checkbox"
+                    name="tienIchThem"
+                    id="cheoThuyen"
+                    value="cheoThuyen"
+                />
+
+                <label for="lanBien">Lặn biển</label>
+                <input
+                    type="checkbox"
+                    name="tienIchThem"
+                    id="lanBien"
+                    value="lanBien"
+                />
+            </div>
+            <br />
+
+            <label for="maGiamGia">Mã giảm giá: </label>
+            <input
+                type="text"
+                id="maGiamGia"
+                name="maGiamGia"
+                placeholder="Nhập mã giảm giá"
+            />
+            <br />
+            <br />
+
+            <div>Điều khoản & chính sách:</div>
+            <label><input type="radio" name="dieuKhoan" /> Đồng ý</label>
+            <label><input type="radio" name="dieuKhoan" /> Không đồng ý</label>
+            <br />
+            <br />
+
+            <input type="submit" value="Xác nhận đặt phòng" />
+        </form>
+    </body>
+</html>
